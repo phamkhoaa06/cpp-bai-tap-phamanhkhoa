@@ -1,0 +1,6 @@
+timestamp,source,plate_text,confidence,valid_format,province_code,province_name,image_file
+20260708_230452_995,upload,18,0.981,False,,,20260708_230452_995_18.jpg
+20260708_230459_060,webcam_manual,unknown,0.0,False,,,20260708_230459_060_unknown.jpg
+20260708_230510_851,webcam_manual,unknown,0.0,False,,,20260708_230510_851_unknown.jpg
+20260708_230818_767,upload,18,0.981,False,,,20260708_230818_767_18.jpg
+20260708_230837_913,upload,30F51315,0.805,True,30,Ha Noi,20260708_230837_913_30F51315.jpg
